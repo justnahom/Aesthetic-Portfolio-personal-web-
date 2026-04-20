@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "SCoRHQmszhI2QEeJvhOWs"
+uri = "file://artifacts/portfolio/public/profile.png"
+type = "image"
+title = "Profile avatar for Alex Chen"
